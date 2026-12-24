@@ -2,11 +2,11 @@
 
 // Saytı yayımlamazdan əvvəl bu bölməni öz məlumatlarınla yenilə.
 const EVENT = {
-  date: "Tarix açıqlanacaq", // Məsələn: "17 yanvar 2027"
+  date: "Tarix açıqlanacaq",
   time: "11:00",
   price: 13,
   year: 2027,
-  formUrl: "", // Google Forms-un iştirakçılar üçün açıq linkini bura yapışdır.
+  formUrl: "https://forms.gle/MTD9mncQxNc7pQV66", 
   logo: "./assets/logo.png",
   poster: "./assets/poster.jpg"
 };
