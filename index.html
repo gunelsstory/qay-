@@ -10,6 +10,44 @@
   <meta property="og:type" content="website">
   <title>QAYƏ — Mən kiməm? | Lumina Group</title>
   <link rel="stylesheet" href="./style.css">
+  <style>
+    .support-contact {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 15px;
+      margin-bottom: 16px;
+      border: 1px solid #353033;
+      border-radius: 9px;
+      background: linear-gradient(110deg, #1d1315, #111113 45%);
+      color: #f4f3f1;
+      text-decoration: none;
+      transition: background .2s, border-color .2s;
+    }
+    .support-contact:hover { border-color: #a24a41; background: #201416; }
+    .support-icon {
+      display: flex;
+      flex: 0 0 40px;
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #653431;
+      border-radius: 10px;
+      background: #2a1719;
+      color: #fa5c49;
+    }
+    .support-headset { position: relative; width: 19px; height: 17px; border: 1.5px solid currentColor; border-bottom: 0; border-radius: 10px 10px 0 0; margin-top: -2px; }
+    .support-headset::before, .support-headset::after { content: ""; position: absolute; top: 8px; width: 5px; height: 10px; border: 1.5px solid currentColor; border-radius: 3px; background: #2a1719; }
+    .support-headset::before { left: -3px; }
+    .support-headset::after { right: -3px; }
+    .support-mic { position: absolute; right: -1px; top: 16px; width: 9px; height: 4px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; border-radius: 0 0 5px 0; }
+    .support-mic::after { content: ""; position: absolute; left: -1px; bottom: -2px; width: 4px; height: 3px; border-radius: 2px; background: currentColor; }
+    .support-content { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 3px; line-height: 1.45; }
+    .support-label { color: #f4f3f1; font-size: 13px; font-weight: 700; }
+    .support-email { color: #fa5c49; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+    .support-arrow { color: #fa5c49; font-size: 18px; flex: 0 0 auto; line-height: 1; margin-left: auto; }
+  </style>
   <script src="./script.js" defer></script>
 </head>
 <body>
@@ -99,6 +137,11 @@
           <p><strong>Qeyd:</strong> Onlayn bilet rəqəmsal məhsul olduğu üçün geri qaytarılması mümkün deyil.</p>
         </section>
         
+        <section class="notice" aria-label="Google Meet giriş qaydası">
+          <span class="notice-icon" aria-hidden="true">i</span>
+          <p><strong>Vacib:</strong> Film-seminara qoşulmaq üçün bilet sifarişi zamanı qeyd etdiyiniz e-poçt ünvanına bağlı Google hesabından istifadə etməyiniz tələb olunur. Digər hesablarla girişə icazə verilməyəcək.</p>
+        </section>
+
         <a class="support-contact" href="mailto:tedbir@gunelsstory.com" aria-label="Dəstək üçün tedbir@gunelsstory.com ünvanına e-poçt göndər">
           <span class="support-icon" aria-hidden="true">
             <span class="support-headset"><span class="support-mic"></span></span>
@@ -107,6 +150,7 @@
             <span class="support-label">Dəstək və əlaqə</span>
             <span class="support-email">tedbir@gunelsstory.com</span>
           </span>
+          <span class="support-arrow" aria-hidden="true">↗</span>
         </a>
 
         <section id="rules" class="rules" aria-labelledby="rules-title">
