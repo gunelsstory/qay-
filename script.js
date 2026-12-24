@@ -2,7 +2,7 @@
 
 // Saytı yayımlamazdan əvvəl bu bölməni öz məlumatlarınla yenilə.
 const EVENT = {
-  date: "Tarix açıqlanacaq",
+  date: "07 fevral 2027",
   time: "11:00",
   price: 13,
   year: 2027,
