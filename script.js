@@ -8,7 +8,7 @@ const EVENT = {
   year: 2027,
   formUrl: "https://forms.gle/MTD9mncQxNc7pQV66", 
   logo: "./assets/logo.png",
-  poster: "./assets/poster.png"
+  poster: "./assets/poster.png?v=2"
 };
 
 document.querySelectorAll("[data-date]").forEach(el => el.textContent = EVENT.date);
